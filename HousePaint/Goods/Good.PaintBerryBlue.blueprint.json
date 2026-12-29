@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintBerryBlue",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Liquid",
+    "StockpileVisualization": "Liquid",
+    "VisibleContainer": "Barrel",
+    "ContainerColor": {
+      "r": 0.2824,
+      "g": 0.4078,
+      "b": 0.6196,
+      "a": 1.0
+    },
+    "ContainerMaterial": "Materials/Goods/Water",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5105,
+    "Icon": "Sprites/HousePaint/PaintBerryBlueIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintBerryBlue.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintBerryBlue.PluralDisplayName"
+  }
+}

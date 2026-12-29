@@ -1,0 +1,7 @@
+{
+  "ToolGroupSpec": {
+    "Id": "HousePaintTool",
+    "DisplayNameLocKey": "HousePaint.Tool",
+    "Icon": "Sprites/HousePaint/Brush"
+  }
+}

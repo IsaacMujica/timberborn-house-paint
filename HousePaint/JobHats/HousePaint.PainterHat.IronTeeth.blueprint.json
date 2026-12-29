@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "HousePaint.PainterHat.IronTeeth",
+    "Factions": [
+      "IronTeeth"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "HPPaintersHut.IronTeeth"
+    ],
+    "Priority": 10,
+    "HatModel": "JobHats/HousePaint.PainterHat.IronTeeth.Model.blueprint"
+  }
+}

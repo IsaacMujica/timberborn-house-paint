@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintEggplantPurple",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Liquid",
+    "StockpileVisualization": "Liquid",
+    "VisibleContainer": "Barrel",
+    "ContainerColor": {
+      "r": 0.4078,
+      "g": 0.2431,
+      "b": 0.4549,
+      "a": 1.0
+    },
+    "ContainerMaterial": "Materials/Goods/Extract",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5108,
+    "Icon": "Sprites/HousePaint/PaintEggplantPurpleIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintEggplantPurple.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintEggplantPurple.PluralDisplayName"
+  }
+}

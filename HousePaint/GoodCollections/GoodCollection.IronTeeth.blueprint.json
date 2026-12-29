@@ -1,0 +1,16 @@
+{
+  "GoodCollectionSpec": {
+    "CollectionId": "IronTeeth",
+    "Goods#append": [
+      "PaintRustRed",
+      "PaintCoffeeBrown",
+      "PaintCornYellow",
+      "PaintEggplantPurple",
+      "PaintAlgaeGreen",
+      "PaintEarthOchre",
+      "PanelRusty",
+      "PanelCorn",
+      "PanelNight"
+    ]
+  }
+}

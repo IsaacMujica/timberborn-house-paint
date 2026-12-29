@@ -1,0 +1,9 @@
+{
+  "BlockObjectToolGroupSpec": {
+    "Id": "HousePaint",
+    "Order": 113,
+    "NameLocKey": "HousePaint.ToolGroup",
+    "Icon": "Sprites/HousePaint/ToolGroup",
+    "FallbackGroup": false
+  }
+}

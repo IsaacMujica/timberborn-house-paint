@@ -1,0 +1,14 @@
+{
+  "BeaverLookSpec": {
+    "Id": "HousePaint.PainterHat.Folktails",
+    "Factions": [
+      "Folktails"
+    ],
+    "Age": "Adult",
+    "Workplaces": [
+      "HPPaintersHut.Folktails"
+    ],
+    "Priority": 10,
+    "HatModel": "JobHats/HousePaint.PainterHat.Folktails.Model.blueprint"
+  }
+}

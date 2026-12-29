@@ -1,0 +1,30 @@
+{
+  "RecipeSpec": {
+    "Id": "PaintCoffeeBrown.IronTeeth",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.PaintCoffeeBrown.PluralDisplayName",
+    "CycleDurationInHours": 2.0,
+    "Ingredients": [
+      {
+        "Id": "CoffeeBean",
+        "Amount": 3
+      },
+      {
+        "Id": "CanolaOil",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "PaintCoffeeBrown",
+        "Amount": 4
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "",
+    "CyclesFuelLasts": 0,
+    "FuelCapacity": 0,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/HousePaint/PaintCoffeeBrownIcon"
+  }
+}

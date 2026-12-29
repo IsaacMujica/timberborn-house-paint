@@ -1,0 +1,34 @@
+{
+  "RecipeSpec": {
+    "Id": "PaintEggplantPurple.IronTeeth",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.PaintEggplantPurple.PluralDisplayName",
+    "CycleDurationInHours": 2.0,
+    "Ingredients": [
+      {
+        "Id": "Eggplant",
+        "Amount": 4
+      },
+      {
+        "Id": "Extract",
+        "Amount": 1
+      },
+      {
+        "Id": "CanolaOil",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "PaintEggplantPurple",
+        "Amount": 4
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "",
+    "CyclesFuelLasts": 0,
+    "FuelCapacity": 0,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/HousePaint/PaintEggplantPurpleIcon"
+  }
+}

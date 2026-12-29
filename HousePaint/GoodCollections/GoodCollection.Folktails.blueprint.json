@@ -1,0 +1,16 @@
+{
+  "GoodCollectionSpec": {
+    "CollectionId": "Folktails",
+    "Goods#append": [
+      "PaintRustRed",
+      "PaintChestnutBrown",
+      "PaintDandelionYellow",
+      "PaintCarrotOrange",
+      "PaintBerryBlue",
+      "PaintEarthOchre",
+      "PaintingWarm",
+      "PaintingSunny",
+      "PaintingRiver"
+    ]
+  }
+}

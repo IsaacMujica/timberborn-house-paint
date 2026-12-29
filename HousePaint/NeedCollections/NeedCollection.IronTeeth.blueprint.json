@@ -1,0 +1,10 @@
+{
+  "NeedCollectionSpec": {
+    "CollectionId": "IronTeeth",
+    "Needs#append": [
+      "HPSplatterWheel",
+      "HPRollingGallery",
+      "HPPaintedHome"
+    ]
+  }
+}

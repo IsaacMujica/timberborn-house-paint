@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PanelNight",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.4078,
+      "g": 0.2431,
+      "b": 0.4549,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 2,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5125,
+    "Icon": "Sprites/HousePaint/PanelNightIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PanelNight.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PanelNight.PluralDisplayName"
+  }
+}

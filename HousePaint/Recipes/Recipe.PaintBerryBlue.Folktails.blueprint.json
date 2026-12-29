@@ -1,0 +1,38 @@
+{
+  "RecipeSpec": {
+    "Id": "PaintBerryBlue.Folktails",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.PaintBerryBlue.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Berries",
+        "Amount": 4
+      },
+      {
+        "Id": "Catalyst",
+        "Amount": 1
+      },
+      {
+        "Id": "PineResin",
+        "Amount": 1
+      },
+      {
+        "Id": "Water",
+        "Amount": 2
+      }
+    ],
+    "Products": [
+      {
+        "Id": "PaintBerryBlue",
+        "Amount": 4
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/HousePaint/PaintBerryBlueIcon"
+  }
+}

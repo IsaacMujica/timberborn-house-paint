@@ -1,0 +1,38 @@
+{
+  "RecipeSpec": {
+    "Id": "PaintDandelionYellow.Folktails",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.PaintDandelionYellow.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Dandelion",
+        "Amount": 4
+      },
+      {
+        "Id": "Extract",
+        "Amount": 1
+      },
+      {
+        "Id": "PineResin",
+        "Amount": 1
+      },
+      {
+        "Id": "Water",
+        "Amount": 2
+      }
+    ],
+    "Products": [
+      {
+        "Id": "PaintDandelionYellow",
+        "Amount": 4
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/HousePaint/PaintDandelionYellowIcon"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PanelCorn",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.8706,
+      "g": 0.7529,
+      "b": 0.3608,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 2,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5124,
+    "Icon": "Sprites/HousePaint/PanelCornIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PanelCorn.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PanelCorn.PluralDisplayName"
+  }
+}

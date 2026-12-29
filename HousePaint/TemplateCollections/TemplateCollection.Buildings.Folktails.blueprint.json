@@ -1,0 +1,16 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "Buildings.Folktails",
+    "Blueprints#append": [
+      "Buildings/HousePaint/HPDyeHouse/HPDyeHouse.Folktails.blueprint",
+      "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.blueprint",
+      "Buildings/HousePaint/HPPictureWalk/HPPictureWalk.Folktails.blueprint",
+      "Buildings/HousePaint/HPBucketShower/HPBucketShower.Folktails.blueprint",
+      "Buildings/HousePaint/HPPaintShelf/HPPaintShelf.Folktails.blueprint",
+      "Buildings/HousePaint/HPPictureRack/HPPictureRack.Folktails.blueprint",
+      "Buildings/HousePaint/HPSidePicture/HPSidePicture.Folktails.blueprint",
+      "Buildings/HousePaint/HPWorkshopFloor/HPWorkshopFloor.Folktails.blueprint",
+      "Buildings/HousePaint/HPPaintersHut/HPPaintersHut.Folktails.blueprint"
+    ]
+  }
+}

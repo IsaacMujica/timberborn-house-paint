@@ -1,0 +1,34 @@
+{
+  "RecipeSpec": {
+    "Id": "PaintCornYellow.IronTeeth",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.PaintCornYellow.PluralDisplayName",
+    "CycleDurationInHours": 2.0,
+    "Ingredients": [
+      {
+        "Id": "Corn",
+        "Amount": 4
+      },
+      {
+        "Id": "Extract",
+        "Amount": 1
+      },
+      {
+        "Id": "CanolaOil",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "PaintCornYellow",
+        "Amount": 4
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "",
+    "CyclesFuelLasts": 0,
+    "FuelCapacity": 0,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/HousePaint/PaintCornYellowIcon"
+  }
+}

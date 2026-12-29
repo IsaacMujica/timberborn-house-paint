@@ -1,0 +1,1052 @@
+{
+  "BuildingSpec": {
+    "SelectionSoundName": "Default",
+    "LoopingSoundName": "",
+    "BuildingCost": [
+      {
+        "Id": "Log",
+        "Amount": 20
+      },
+      {
+        "Id": "Plank",
+        "Amount": 15
+      },
+      {
+        "Id": "Gear",
+        "Amount": 5
+      }
+    ],
+    "ScienceCost": 350,
+    "PlaceFinished": false,
+    "FinishableWithBeaversOnSite": false,
+    "DrawRangeBoundsOnIt": false
+  },
+  "BuildingModelSpec": {
+    "FinishedModelName": "#Finished",
+    "UnfinishedModelName": "#Unfinished",
+    "FinishedUncoveredModelName": "",
+    "UndergroundModelName": "",
+    "ConstructionModeModel": "Finished",
+    "UndergroundModelDepth": 0
+  },
+  "TemplateSpec": {
+    "TemplateName": "HPTailStudio.Folktails",
+    "BackwardCompatibleTemplateNames": [],
+    "RequiredFeatureToggle": "",
+    "DisablingFeatureToggle": ""
+  },
+  "AttractionSpec": {
+    "Effects": [
+      {
+        "NeedId": "HPTailStudio",
+        "PointsPerHour": 0.6,
+        "SatisfyToMaxValue": false
+      }
+    ]
+  },
+  "FixedSlotManagerSpec": {},
+  "TransformSlotInitializerSpec": {
+    "Slots": [
+      {
+        "SlotKeyword": "Paint",
+        "Animation": "Punching",
+        "Inanimate": false,
+        "RandomizeYRotation": false,
+        "WaterSlot": false
+      }
+    ]
+  },
+  "EnterableSpec": {
+    "OperatingState": "Finished",
+    "LimitedCapacityFinished": true,
+    "CapacityFinished": 8,
+    "LimitedCapacityUnfinished": false,
+    "CapacityUnfinished": 0
+  },
+  "BlockObjectSpec": {
+    "Size": {
+      "X": 3,
+      "Y": 3,
+      "Z": 2
+    },
+    "Blocks": [
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      }
+    ],
+    "Entrance": {
+      "HasEntrance": true,
+      "Coordinates": {
+        "X": 1,
+        "Y": -1,
+        "Z": 0
+      }
+    },
+    "BaseZ": 0,
+    "Overridable": false,
+    "Flippable": true
+  },
+  "BuildingAccessibleSpec": {
+    "LocalAccess": {
+      "X": 1.5,
+      "Y": 0.05,
+      "Z": 0.15
+    },
+    "ForceOneFinalAccess": false
+  },
+  "PlaceableBlockObjectSpec": {
+    "ToolGroupId": "HousePaint",
+    "ToolOrder": 80,
+    "ToolShape": "Square",
+    "Layout": "Single",
+    "CustomPivot": {
+      "HasCustomPivot": false,
+      "Coordinates": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "CanBeAttachedToTerrainSide": false,
+    "DevModeTool": false
+  },
+  "LabeledEntitySpec": {
+    "DisplayNameLocKey": "Building.HPTailStudio.DisplayName",
+    "DescriptionLocKey": "Building.HPTailStudio.Description",
+    "FlavorDescriptionLocKey": "Building.HPTailStudio.FlavorDescription",
+    "Icon": "Buildings/HousePaint/HPTailStudio/HPTailStudio.FolktailsIcon"
+  },
+  "GoodConsumingBuildingSpec": {
+    "FullInventoryWorkHours": 50,
+    "ConsumedGoods": [
+      {
+        "GoodId": "Paper",
+        "GoodPerHour": 0.1
+      },
+      {
+        "GoodId": "Water",
+        "GoodPerHour": 0.1
+      }
+    ]
+  },
+  "GoodConsumingAttractionSpec": {},
+  "HousePaintStudioSpec": {
+    "PaintsWith": "Tail",
+    "TailAnimation": "BeaverAdult_idle_tapping_tail",
+    "VisitsPerPicture": 8,
+    "ShowerHours": 0.25,
+    "ShareWhoShower": 0.8,
+    "LaneX": 2.02
+  },
+  "HousePaintSamplesSpec": {
+    "FrameKeyword": "#Sample",
+    "PictureWidth": 0.44,
+    "PictureHeight": 0.44
+  },
+  "HousePaintShowerSpec": {
+    "PlaceName": "#Shower",
+    "WaterAttachment": "ShowerWater",
+    "HandleName": "#Bucket",
+    "HandleTurn": {
+      "X": -62.0,
+      "Y": 0.0,
+      "Z": 0.0
+    }
+  },
+  "HousePaintTanksSpec": {
+    "PartPrefix": "#Paint.",
+    "BarrelsPerPaint": 5
+  },
+  "HousePaintRackSpec": {
+    "PlaceKeyword": "#Stock",
+    "PictureSize": 0.4,
+    "BothSides": false
+  },
+  "ConstructionSiteProgressVisualizerSpec": {
+    "ProgressThresholds": [
+      0.3
+    ]
+  },
+  "TemplateAttachmentsSpec": {
+    "Attachments": [
+      {
+        "AttachmentId": "ShowerWater",
+        "Prefab": "Buildings/Wellbeing/Shower/ShowerWater",
+        "Parent": "#Finished",
+        "Position": {
+          "X": 2.5,
+          "Y": 1.14,
+          "Z": 1.12
+        },
+        "Rotation": {
+          "X": 90.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "CreateInstantly": true
+      }
+    ]
+  },
+  "Children": {
+    "#Finished": {
+      "CollidersSpec": {
+        "BoxColliders": [
+          {
+            "Center": {
+              "X": 1.5,
+              "Y": 0.05,
+              "Z": 1.5
+            },
+            "Size": {
+              "X": 3,
+              "Y": 0.1,
+              "Z": 3
+            }
+          },
+          {
+            "Center": {
+              "X": 1.5,
+              "Y": 1.0,
+              "Z": 2.7
+            },
+            "Size": {
+              "X": 3,
+              "Y": 2.0,
+              "Z": 0.6000000000000001
+            }
+          },
+          {
+            "Center": {
+              "X": 1.5,
+              "Y": 1.9,
+              "Z": 2.21
+            },
+            "Size": {
+              "X": 3,
+              "Y": 0.19999999999999996,
+              "Z": 0.3799999999999999
+            }
+          },
+          {
+            "Center": {
+              "X": 0.5,
+              "Y": 0.6,
+              "Z": 1.0350000000000001
+            },
+            "Size": {
+              "X": 0.7,
+              "Y": 1.2,
+              "Z": 0.44999999999999996
+            }
+          },
+          {
+            "Center": {
+              "X": 1.5,
+              "Y": 0.6,
+              "Z": 1.0350000000000001
+            },
+            "Size": {
+              "X": 0.7000000000000002,
+              "Y": 1.2,
+              "Z": 0.44999999999999996
+            }
+          },
+          {
+            "Center": {
+              "X": 2.5,
+              "Y": 0.8,
+              "Z": 1.125
+            },
+            "Size": {
+              "X": 0.9000000000000004,
+              "Y": 1.6,
+              "Z": 0.45000000000000007
+            }
+          },
+          {
+            "Center": {
+              "X": 0.54,
+              "Y": 0.425,
+              "Z": 0.21000000000000002
+            },
+            "Size": {
+              "X": 1.04,
+              "Y": 0.85,
+              "Z": 0.38
+            }
+          },
+          {
+            "Center": {
+              "X": 2.46,
+              "Y": 0.425,
+              "Z": 0.21000000000000002
+            },
+            "Size": {
+              "X": 1.04,
+              "Y": 0.85,
+              "Z": 0.38
+            }
+          }
+        ],
+        "SphereColliders": [],
+        "CapsuleColliders": []
+      },
+      "Children": {
+        "#Model": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.Model"
+          }
+        },
+        "#Slot#Paint1": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.42,
+              "Y": 0.06,
+              "Z": 2.02
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint2": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.05,
+              "Y": 0.06,
+              "Z": 2.02
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint3": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.95,
+              "Y": 0.06,
+              "Z": 2.02
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint4": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.58,
+              "Y": 0.06,
+              "Z": 2.02
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint5": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.5,
+              "Y": 0.06,
+              "Z": 0.6
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint6": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.5,
+              "Y": 0.06,
+              "Z": 1.47
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 180.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint7": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.5,
+              "Y": 0.06,
+              "Z": 0.6
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Slot#Paint8": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.5,
+              "Y": 0.06,
+              "Z": 1.47
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 180.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Bucket": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.5,
+              "Y": 1.38,
+              "Z": 1.12
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.Bucket.Model"
+          }
+        },
+        "#Shower": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.5,
+              "Y": 0.1,
+              "Z": 1.12
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 180.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample1": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.42,
+              "Y": 0.83,
+              "Z": 2.42
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample2": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.05,
+              "Y": 0.83,
+              "Z": 2.42
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample3": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.95,
+              "Y": 0.83,
+              "Z": 2.42
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample4": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.58,
+              "Y": 0.83,
+              "Z": 2.42
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample5": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.5,
+              "Y": 0.86,
+              "Z": 0.911
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample6": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.5,
+              "Y": 0.86,
+              "Z": 1.149
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 180.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample7": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.5,
+              "Y": 0.86,
+              "Z": 0.911
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Sample8": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.5,
+              "Y": 0.86,
+              "Z": 1.149
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 180.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Paint.RustRed": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.19,
+              "Y": 0.087,
+              "Z": 0.2
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.26039999999999996,
+              "Y": 0.64,
+              "Z": 0.26039999999999996
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.PaintRustRed.Model"
+          }
+        },
+        "#Paint.ChestnutBrown": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.54,
+              "Y": 0.087,
+              "Z": 0.2
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.26039999999999996,
+              "Y": 0.64,
+              "Z": 0.26039999999999996
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.PaintChestnutBrown.Model"
+          }
+        },
+        "#Paint.DandelionYellow": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.89,
+              "Y": 0.087,
+              "Z": 0.2
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.26039999999999996,
+              "Y": 0.64,
+              "Z": 0.26039999999999996
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.PaintDandelionYellow.Model"
+          }
+        },
+        "#Paint.CarrotOrange": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.11,
+              "Y": 0.087,
+              "Z": 0.2
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.26039999999999996,
+              "Y": 0.64,
+              "Z": 0.26039999999999996
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.PaintCarrotOrange.Model"
+          }
+        },
+        "#Paint.BerryBlue": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.46,
+              "Y": 0.087,
+              "Z": 0.2
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.26039999999999996,
+              "Y": 0.64,
+              "Z": 0.26039999999999996
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.PaintBerryBlue.Model"
+          }
+        },
+        "#Paint.EarthOchre": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.81,
+              "Y": 0.087,
+              "Z": 0.2
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.26039999999999996,
+              "Y": 0.64,
+              "Z": 0.26039999999999996
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.PaintEarthOchre.Model"
+          }
+        },
+        "#Stock01": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.31,
+              "Y": 1.36,
+              "Z": 2.33
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Stock02": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.786,
+              "Y": 1.36,
+              "Z": 2.33
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Stock03": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.262,
+              "Y": 1.36,
+              "Z": 2.33
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Stock04": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.738,
+              "Y": 1.36,
+              "Z": 2.33
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Stock05": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.214,
+              "Y": 1.36,
+              "Z": 2.33
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        },
+        "#Stock06": {
+          "TransformSpec": {
+            "Position": {
+              "X": 2.69,
+              "Y": 1.36,
+              "Z": 2.33
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          }
+        }
+      }
+    },
+    "#Unfinished": {
+      "Children": {
+        "ConstructionBase3x3#nested": {
+          "BlueprintPath": "ConstructionBases/ConstructionBase3x3/ConstructionBase3x3.blueprint"
+        },
+        "ConstructionStage0": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPTailStudio/HPTailStudio.Folktails.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 1.5,
+                  "Y": 0.25,
+                  "Z": 1.5
+                },
+                "Size": {
+                  "X": 3,
+                  "Y": 0.5,
+                  "Z": 3
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        }
+      }
+    }
+  }
+}

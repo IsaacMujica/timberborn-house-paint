@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintingRiver",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.2824,
+      "g": 0.4078,
+      "b": 0.6196,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 2,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5122,
+    "Icon": "Sprites/HousePaint/PaintingRiverIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintingRiver.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintingRiver.PluralDisplayName"
+  }
+}

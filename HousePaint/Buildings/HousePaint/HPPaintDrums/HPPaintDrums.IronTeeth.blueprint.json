@@ -1,0 +1,336 @@
+{
+  "BuildingSpec": {
+    "SelectionSoundName": "Default",
+    "LoopingSoundName": "",
+    "BuildingCost": [
+      {
+        "Id": "Plank",
+        "Amount": 10
+      },
+      {
+        "Id": "MetalPart",
+        "Amount": 5
+      }
+    ],
+    "ScienceCost": 120,
+    "PlaceFinished": false,
+    "FinishableWithBeaversOnSite": false,
+    "DrawRangeBoundsOnIt": false
+  },
+  "BuildingModelSpec": {
+    "FinishedModelName": "#Finished",
+    "UnfinishedModelName": "#Unfinished",
+    "FinishedUncoveredModelName": "",
+    "UndergroundModelName": "",
+    "ConstructionModeModel": "Finished",
+    "UndergroundModelDepth": 0
+  },
+  "TemplateSpec": {
+    "TemplateName": "HPPaintDrums.IronTeeth",
+    "BackwardCompatibleTemplateNames": [],
+    "RequiredFeatureToggle": "",
+    "DisablingFeatureToggle": ""
+  },
+  "BlockObjectSpec": {
+    "Size": {
+      "X": 2,
+      "Y": 1,
+      "Z": 2
+    },
+    "Blocks": [
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "Any",
+        "Occupations": "All",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      }
+    ],
+    "Entrance": {
+      "HasEntrance": false,
+      "Coordinates": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    "BaseZ": 0,
+    "Overridable": false,
+    "Flippable": true
+  },
+  "PlaceableBlockObjectSpec": {
+    "ToolGroupId": "HousePaint",
+    "ToolOrder": 70,
+    "ToolShape": "Square",
+    "Layout": "Single",
+    "CustomPivot": {
+      "HasCustomPivot": false,
+      "Coordinates": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "CanBeAttachedToTerrainSide": false,
+    "DevModeTool": false
+  },
+  "LabeledEntitySpec": {
+    "DisplayNameLocKey": "Building.HPPaintDrums.DisplayName",
+    "DescriptionLocKey": "Building.HPPaintDrums.Description",
+    "FlavorDescriptionLocKey": "Building.HPPaintDrums.FlavorDescription",
+    "Icon": "Buildings/HousePaint/HPPaintDrums/HPPaintDrums.IronTeethIcon"
+  },
+  "HousePaintSidePartSpec": {
+    "MainBuildings": [
+      "HPSplatterWheel.IronTeeth"
+    ],
+    "MostPerBuilding": 2
+  },
+  "HousePaintTanksSpec": {
+    "PartPrefix": "#Paint.",
+    "BarrelsPerPaint": 10
+  },
+  "ConstructionSiteProgressVisualizerSpec": {
+    "ProgressThresholds": [
+      0.3
+    ]
+  },
+  "Children": {
+    "#Finished": {
+      "CollidersSpec": {
+        "BoxColliders": [
+          {
+            "Center": {
+              "X": 1.0,
+              "Y": 0.95,
+              "Z": 0.5
+            },
+            "Size": {
+              "X": 1.94,
+              "Y": 1.9,
+              "Z": 0.8999999999999999
+            }
+          }
+        ],
+        "SphereColliders": [],
+        "CapsuleColliders": []
+      },
+      "Children": {
+        "#Model": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPPaintDrums/HPPaintDrums.IronTeeth.Model"
+          }
+        },
+        "#Paint.RustRed": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.35,
+              "Y": 0.11699999999999999,
+              "Z": 0.26
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.3696,
+              "Y": 0.62,
+              "Z": 0.3696
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPSplatterWheel/HPSplatterWheel.IronTeeth.PaintRustRed.Model"
+          }
+        },
+        "#Paint.CoffeeBrown": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.0,
+              "Y": 0.11699999999999999,
+              "Z": 0.26
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.3696,
+              "Y": 0.62,
+              "Z": 0.3696
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPSplatterWheel/HPSplatterWheel.IronTeeth.PaintCoffeeBrown.Model"
+          }
+        },
+        "#Paint.CornYellow": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.65,
+              "Y": 0.11699999999999999,
+              "Z": 0.26
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.3696,
+              "Y": 0.62,
+              "Z": 0.3696
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPSplatterWheel/HPSplatterWheel.IronTeeth.PaintCornYellow.Model"
+          }
+        },
+        "#Paint.EggplantPurple": {
+          "TransformSpec": {
+            "Position": {
+              "X": 0.35,
+              "Y": 0.917,
+              "Z": 0.72
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.3696,
+              "Y": 0.62,
+              "Z": 0.3696
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPSplatterWheel/HPSplatterWheel.IronTeeth.PaintEggplantPurple.Model"
+          }
+        },
+        "#Paint.AlgaeGreen": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.0,
+              "Y": 0.917,
+              "Z": 0.72
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.3696,
+              "Y": 0.62,
+              "Z": 0.3696
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPSplatterWheel/HPSplatterWheel.IronTeeth.PaintAlgaeGreen.Model"
+          }
+        },
+        "#Paint.EarthOchre": {
+          "TransformSpec": {
+            "Position": {
+              "X": 1.65,
+              "Y": 0.917,
+              "Z": 0.72
+            },
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale": {
+              "X": 0.3696,
+              "Y": 0.62,
+              "Z": 0.3696
+            }
+          },
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPSplatterWheel/HPSplatterWheel.IronTeeth.PaintEarthOchre.Model"
+          }
+        }
+      }
+    },
+    "#Unfinished": {
+      "Children": {
+        "ConstructionBase": {
+          "Children": {
+            "ConstructionBase1x1#nested": {
+              "BlueprintPath": "ConstructionBases/ConstructionBase1x1/ConstructionBase1x1.blueprint"
+            },
+            "ConstructionBase1x1Right#nested": {
+              "BlueprintPath": "ConstructionBases/ConstructionBase1x1/ConstructionBase1x1.blueprint",
+              "Modification": {
+                "TransformSpec": {
+                  "Position": {
+                    "X": 1.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Rotation": {
+                    "X": 0.0,
+                    "Y": 0.0,
+                    "Z": 0.0
+                  },
+                  "Scale": {
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ConstructionStage0": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousePaint/HPPaintDrums/HPPaintDrums.IronTeeth.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 1.0,
+                  "Y": 0.25,
+                  "Z": 0.5
+                },
+                "Size": {
+                  "X": 2,
+                  "Y": 0.5,
+                  "Z": 1
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        }
+      }
+    }
+  }
+}

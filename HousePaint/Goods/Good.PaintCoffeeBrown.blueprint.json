@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintCoffeeBrown",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Liquid",
+    "StockpileVisualization": "Liquid",
+    "VisibleContainer": "Barrel",
+    "ContainerColor": {
+      "r": 0.3608,
+      "g": 0.2431,
+      "b": 0.1804,
+      "a": 1.0
+    },
+    "ContainerMaterial": "Materials/Goods/Coffee",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5106,
+    "Icon": "Sprites/HousePaint/PaintCoffeeBrownIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintCoffeeBrown.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintCoffeeBrown.PluralDisplayName"
+  }
+}

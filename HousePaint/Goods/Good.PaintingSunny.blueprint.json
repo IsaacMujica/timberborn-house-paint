@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintingSunny",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.8863,
+      "g": 0.7294,
+      "b": 0.2588,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 2,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5121,
+    "Icon": "Sprites/HousePaint/PaintingSunnyIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintingSunny.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintingSunny.PluralDisplayName"
+  }
+}

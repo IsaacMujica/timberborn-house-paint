@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintDandelionYellow",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Liquid",
+    "StockpileVisualization": "Liquid",
+    "VisibleContainer": "Barrel",
+    "ContainerColor": {
+      "r": 0.8863,
+      "g": 0.7294,
+      "b": 0.2588,
+      "a": 1.0
+    },
+    "ContainerMaterial": "Materials/Goods/CanolaOil",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5103,
+    "Icon": "Sprites/HousePaint/PaintDandelionYellowIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintDandelionYellow.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintDandelionYellow.PluralDisplayName"
+  }
+}

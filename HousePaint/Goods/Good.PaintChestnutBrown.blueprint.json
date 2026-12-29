@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintChestnutBrown",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Liquid",
+    "StockpileVisualization": "Liquid",
+    "VisibleContainer": "Barrel",
+    "ContainerColor": {
+      "r": 0.4392,
+      "g": 0.2667,
+      "b": 0.1725,
+      "a": 1.0
+    },
+    "ContainerMaterial": "Materials/Goods/Coffee",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 1,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5102,
+    "Icon": "Sprites/HousePaint/PaintChestnutBrownIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintChestnutBrown.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintChestnutBrown.PluralDisplayName"
+  }
+}

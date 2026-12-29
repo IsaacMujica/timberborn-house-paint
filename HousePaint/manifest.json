@@ -1,0 +1,26 @@
+{
+  "Name": "Beaver House Paint",
+  "Version": "0.7.0.3",
+  "Id": "LocalAI.HousePaint",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "Beavers make paint and paint their homes in the favorite color of whoever has lived there longest, or in the one you pick. Six colors for each faction, painters, studios and galleries that you can extend, and pictures. Optional: Moddable Tool Groups adds a brush to paint many houses at once, Mod Settings adds the options.",
+  "RequiredMods": [
+    {
+      "Id": "LocalAI.BeaverKit",
+      "MinimumVersion": "0.7.0.0"
+    }
+  ],
+  "OptionalMods": [
+    {
+      "Id": "ModdableToolGroups"
+    },
+    {
+      "Id": "eMka.ModSettings",
+      "MinimumVersion": "1.1.1"
+    },
+    {
+      "Id": "LocalAI.TimberbornBetterToolbar",
+      "MinimumVersion": "0.6.8.0"
+    }
+  ]
+}

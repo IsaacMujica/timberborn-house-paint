@@ -1,0 +1,25 @@
+{
+  "GoodSpec": {
+    "Id": "PaintingWarm",
+    "BackwardCompatibleIds": [],
+    "ConsumptionEffects": [],
+    "GoodType": "Box",
+    "StockpileVisualization": "Box",
+    "VisibleContainer": "Box",
+    "ContainerColor": {
+      "r": 0.6196,
+      "g": 0.2275,
+      "b": 0.1647,
+      "a": 1.0
+    },
+    "ContainerMaterial": "",
+    "CarryingAnimation": "CarryInHands",
+    "Weight": 2,
+    "GoodGroupId": "Materials",
+    "GoodOrder": 5120,
+    "Icon": "Sprites/HousePaint/PaintingWarmIcon",
+    "ForceImport": false,
+    "DisplayNameLocKey": "Good.PaintingWarm.DisplayName",
+    "PluralDisplayNameLocKey": "Good.PaintingWarm.PluralDisplayName"
+  }
+}

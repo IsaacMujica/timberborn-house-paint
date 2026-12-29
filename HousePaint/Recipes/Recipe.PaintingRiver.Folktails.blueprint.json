@@ -1,0 +1,34 @@
+{
+  "RecipeSpec": {
+    "Id": "PaintingRiver.Folktails",
+    "BackwardCompatibleIds": [],
+    "DisplayLocKey": "Good.PaintingRiver.PluralDisplayName",
+    "CycleDurationInHours": 3.0,
+    "Ingredients": [
+      {
+        "Id": "Paper",
+        "Amount": 2
+      },
+      {
+        "Id": "PaintBerryBlue",
+        "Amount": 1
+      },
+      {
+        "Id": "PaintDandelionYellow",
+        "Amount": 1
+      }
+    ],
+    "Products": [
+      {
+        "Id": "PaintingRiver",
+        "Amount": 2
+      }
+    ],
+    "ProducedSciencePoints": 0,
+    "Fuel": "Log",
+    "CyclesFuelLasts": 10,
+    "FuelCapacity": 5,
+    "CyclesCapacity": 10,
+    "Icon": "Sprites/HousePaint/PaintingRiverIcon"
+  }
+}
