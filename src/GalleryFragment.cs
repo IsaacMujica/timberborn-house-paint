@@ -23,6 +23,7 @@ namespace HousePaint
             var lines = pictures.Select(picture => _loc.T("HousePaint.Gallery.Picture", _loc.T(picture.NameKey), $"{picture.Until - _clock.PartialDayNumber:0.0}"))
                 .Prepend(_loc.T("HousePaint.Gallery.Frames", pictures.Count, gallery.Frames))
                 .Append(_loc.T("HousePaint.Gallery.Spare", gallery.Inventory.TotalAmountInStock, gallery.SparePlaces));
+            if (gallery.GetComponent<WholeCollection>()) lines = lines.Prepend(_loc.T(gallery.ShowsEveryKind ? "HousePaint.Gallery.Whole" : "HousePaint.Gallery.NotWhole"));
             return string.Join("\n", lines);
         }
     }

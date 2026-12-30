@@ -81,7 +81,7 @@
   },
   "PlaceableBlockObjectSpec": {
     "ToolGroupId": "HousePaint",
-    "ToolOrder": 160,
+    "ToolOrder": 170,
     "ToolShape": "Square",
     "Layout": "Single",
     "CustomPivot": {

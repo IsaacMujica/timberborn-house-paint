@@ -56,6 +56,7 @@ namespace HousePaint
             Bind<PaintedHomeBonus>().AsSingleton();
             Bind<Gallery>().AsTransient();
             Bind<GalleryStatus>().AsTransient();
+            Bind<WholeCollection>().AsTransient();
             Bind<StudioPaintInventory>().AsSingleton();
             Bind<StudioPicturesInventory>().AsSingleton();
             Bind<StudioFragment>().AsSingleton();
@@ -141,6 +142,7 @@ namespace HousePaint
                 builder.AddDecorator<SideFrame, EntityMaterials>();
                 builder.AddDecorator<HousePaintSidePartSpec, AttachedPart>();
                 builder.AddDecorator<HousePaintGallerySpec, Gallery>();
+                builder.AddDecorator<HousePaintWholeCollectionSpec, WholeCollection>();
                 builder.AddDecorator<Gallery, AttachedMain>();
                 builder.AddDecorator<Gallery, SideParts>();
                 builder.AddDecorator<Gallery, EntityMaterials>();

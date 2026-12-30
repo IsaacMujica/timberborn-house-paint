@@ -4,6 +4,8 @@
     "Needs#append": [
       "HPSplatterWheel",
       "HPRollingGallery",
+      "HPPanelVault",
+      "HPPanelVaultWhole",
       "HPPaintedHome"
     ]
   }

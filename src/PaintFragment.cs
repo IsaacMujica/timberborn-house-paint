@@ -94,7 +94,7 @@ namespace HousePaint
             if (!_house.ByPlayer && district && district.Decided)
                 yield return _loc.T("HousePaint.House.District", district.PaintId == null ? _loc.T("HousePaint.NoPaint") : Name(district.PaintId));
             var chooser = ResidentsChoice.Chooser(_house.Dwelling);
-            if (chooser) yield return _loc.T("HousePaint.House.Longest", chooser.FirstName, Name(chooser.Favourite));
+            if (chooser && chooser.Favourite != null) yield return _loc.T("HousePaint.House.Longest", chooser.FirstName, Name(chooser.Favourite));
         }
 
         private string Name(string paint) => _loc.T(Paint.Find(paint).NameKey);

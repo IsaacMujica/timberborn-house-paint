@@ -18,6 +18,9 @@ namespace HousePaint
         /// <summary>For a wheel: how fast it turns around the line to the front. 0 for a part that slides.</summary>
         [Serialize] public float DegreesPerSecond { get; init; }
 
+        /// <summary>For a drum: the wheel turns around the upright line instead.</summary>
+        [Serialize] public bool Upright { get; init; }
+
         /// <summary>For a rail: how far it slides to each side, in tiles.</summary>
         [Serialize] public float Slide { get; init; }
 
@@ -69,7 +72,7 @@ namespace HousePaint
             if (_wanted == 0f && _speed == 0f) return;
             _speed = Mathf.MoveTowards(_speed, _wanted, Time.deltaTime / SecondsToFullSpeed);
             var step = _speed * Time.deltaTime;
-            if (_spec.DegreesPerSecond != 0f) _part.Rotate(0f, 0f, _spec.DegreesPerSecond * step, Space.Self);
+            if (_spec.DegreesPerSecond != 0f) _part.Rotate(_spec.Upright ? Vector3.up : Vector3.forward, _spec.DegreesPerSecond * step, Space.Self);
             if (_spec.Slide == 0f) return;
             _time = Mathf.Repeat(_time + step / _spec.SlideSeconds, 1f);
             _part.localPosition = _start + new Vector3(_spec.Slide * Mathf.Sin(_time * 2f * Mathf.PI), 0f, 0f);

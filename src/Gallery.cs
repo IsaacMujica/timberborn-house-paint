@@ -68,6 +68,20 @@ namespace HousePaint
         /// <summary>Pictures there is a place for, besides the ones that hang.</summary>
         public int SparePlaces => _sides.Racks.Sum(rack => rack.Places);
 
+        /// <summary>Whether each kind of picture this faction makes hangs here at least once.</summary>
+        public bool ShowsEveryKind
+        {
+            get
+            {
+                foreach (var good in Inventory.InputGoods)
+                {
+                    if (!Shows(good)) return false;
+                }
+
+                return true;
+            }
+        }
+
         public bool CanUse => Efficiency > 0f;
 
         public float Efficiency
@@ -166,6 +180,21 @@ namespace HousePaint
         {
             var best = all.Where(better).ToList();
             return best.Count > 0 ? best : all;
+        }
+
+        private bool Shows(string goodId)
+        {
+            foreach (var frame in _frames)
+            {
+                if (frame.Picture?.Kind.GoodId == goodId) return true;
+            }
+
+            foreach (var side in _sides.Frames)
+            {
+                if (side && side.Frame?.Picture?.Kind.GoodId == goodId) return true;
+            }
+
+            return false;
         }
 
         private void ShowRacks() => Rack.ShowStock(_sides.Racks, Inventory);

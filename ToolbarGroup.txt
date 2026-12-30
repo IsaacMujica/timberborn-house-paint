@@ -13,7 +13,9 @@ HPRollingGallery.IronTeeth
 HPPanelRack.IronTeeth
 HPSidePanel.IronTeeth
 HPWorkshopFloor.IronTeeth
+HPPanelVault.IronTeeth
 HPPictureWalk.Folktails
 HPPictureRack.Folktails
 HPSidePicture.Folktails
 HPWorkshopFloor.Folktails
+HPPaintedHall.Folktails

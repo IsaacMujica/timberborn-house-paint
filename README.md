@@ -11,7 +11,7 @@ Beaver House Paint is a Timberborn mod that lets beavers make paint and paint th
 - Beavers paint their homes in the favourite colour of the one who has lived there longest, or in the one you pick.
 - Make paint from berries, corn, scrap metal and more, six colours for each faction.
 - Let beavers paint for fun in a studio. Some walk home covered in it.
-- Hang their pictures in a gallery.
+- Hang their pictures in a gallery, or fill a museum for the whole town.
 
 ![An Iron Teeth street in six colours](pictures/02-iron-teeth-street.jpg)
 
@@ -28,7 +28,9 @@ Beaver House Paint is a Timberborn mod that lets beavers make paint and paint th
 |---|---|---|---|---|---|---|
 | Dye House | Folktails | 2 × 2 × 2 | 1 |  | 15 logs, 10 planks, 10 gears | 300 |
 | Paint Mill | Iron Teeth | 2 × 3 × 3 | 1 | 100 hp | 30 planks, 15 gears, 10 metal parts | 300 |
+| Painted Hall | Folktails | 6 × 5 × 4 |  |  | 120 planks, 60 treated planks, 20 metal blocks | 4,000 |
 | Painter's Hut | Both | 2 × 2 × 2 | 2 |  | 15 logs, 10 planks | 100 |
+| Panel Vault | Iron Teeth | 6 × 4 × 4 |  | 150 hp | 80 planks, 60 gears, 40 metal blocks | 4,000 |
 | Picture Walk | Folktails | 5 × 3 × 2 |  |  | 40 logs, 30 planks, 10 treated planks | 800 |
 | Rolling Gallery | Iron Teeth | 4 × 3 × 2 |  | 50 hp | 50 planks, 20 gears, 20 metal parts | 800 |
 | Splatter Wheel | Iron Teeth | 3 × 3 × 3 |  | 100 hp | 30 planks, 15 gears, 10 metal parts | 350 |
@@ -36,6 +38,13 @@ Beaver House Paint is a Timberborn mod that lets beavers make paint and paint th
 | Workshop Floor | Both | 1 × 1 × 1 |  |  | 1 plank | 60 |
 
 ![A Tail Studio with its parts, and a Picture Walk](pictures/04-tail-studio.jpg)
+
+### The museums
+The Painted Hall and the Panel Vault show twelve pictures each, for 20 visitors, and keep six spare ones. One picture is enough to open. While all three kinds hang, a visit also fills a second need. The drum of the Panel Vault turns the panels past the benches; without power it closes. See [src/WholeCollection.cs](src/WholeCollection.cs).
+
+![A Painted Hall with visitors](pictures/07-painted-hall.jpg)
+
+![A Panel Vault with visitors](pictures/08-panel-vault.jpg)
 
 ### Parts to attach
 They stand beside a studio or gallery, two of a kind at most. They hold nothing themselves: the main building fills them.
@@ -104,9 +113,11 @@ A finished house is one mesh, and its materials are melted into one shared pictu
 |---|---|---|
 | Tail Studio or Splatter Wheel | 1 | 15% |
 | Picture Walk or Rolling Gallery | 2 | 10% |
+| Painted Hall or Panel Vault | 2 | 10% |
+| The same, while all three kinds of pictures hang | 2 | 10% |
 | Painted home | 1 | 40% |
 
-A picture hangs for 5 days. Each faction has 15 different ones.
+A picture hangs for 5 days, in a museum for 20. Each faction has 15 different ones.
 
 ### What it changes in the game
 There are no patches. Paint on beavers, their favourite colours and their hats go through Package Beaver.
@@ -129,7 +140,7 @@ With Mod Settings installed:
 ## Works with other mods
 
 - **[Better Toolbar](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701)** 0.6.8 or newer: supported. The buildings keep their own toolbar group.
-- **[More Leisure & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030)** and **[Houses and Decorations](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175)**: realistic mode covers their painted buildings too.
+- **[More Leisure & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030)** and **[More Houses & Decor](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175)**: realistic mode covers their painted buildings too.
 
 ### For modders
 A new house can be painted without any code when a wall uses one of these materials: `PlasteredWood_White`, `Plaster_White`, `BaseWood_White` or `IrregularPlanks_White` for Folktails, and `PlasteredWood_Orange`, `Plaster_Orange` or `Plaster_White` for Iron Teeth. The first one that the house has counts as its wall.
@@ -165,7 +176,7 @@ Post in the Discussions tab of the [Workshop page](https://steamcommunity.com/sh
 
 ## About
 
-- Version described: 0.7.0.3. The version history is in the Workshop page's Change Notes.
+- Version described: 0.8.0.1. The version history is in the Workshop page's Change Notes.
 - Made with the help of AI: AI tools were used to write, test and document this mod.
 - Licence: [MIT](LICENSE). You may reuse and change this code if you keep the copyright notice. It covers this repository only, not the game or other mods.
 - This is a fan-made mod. It is not made or endorsed by Mechanistry.
